@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "616842264791",
+    "project_id": "safechoice-83125",
+    "storage_bucket": "safechoice-83125.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:616842264791:android:bb063760a69ab9d3e1b092",
+        "android_client_info": {
+          "package_name": "ru.bezopasnyvybor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOn7n9w3knvtQNrfvr00R6FAn9ItHHsCE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
